@@ -1,0 +1,9 @@
+# Small Unity sample assets are stored as ordinary Git blobs.
+*.fbx binary
+*.blend binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary
