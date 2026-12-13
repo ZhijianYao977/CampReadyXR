@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/CampReadyXR/Scenes/T00_XR_Base_Test.unity
+    path: Assets/CampReadyXR/Common/Scenes/T00_XR_Base_Test.unity
     guid: b9f95179efbd2e24bb8781a89dc5b621
   m_configObjects:
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 4c261fc3dd4c2954fb5c2ec25e614cd6, type: 2}

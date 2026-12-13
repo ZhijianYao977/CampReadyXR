@@ -4,11 +4,11 @@
 
 | 用途 | 项目路径 |
 | --- | --- |
-| 公共玩家 Rig | `Assets/CampReadyXR/Prefabs/CommonXROrigin.prefab` |
-| Interaction Manager、Input Action Manager、EventSystem | `Assets/Samples/XR Interaction Toolkit/2.5.4/Starter Assets/Prefabs/XR Interaction Setup.prefab` |
-| 公共输入动作 | `Assets/Samples/XR Interaction Toolkit/2.5.4/Starter Assets/XRI Default Input Actions.inputactions` |
+| 公共玩家 Rig | `Assets/CampReadyXR/Common/Prefabs/CommonXROrigin.prefab` |
+| Interaction Manager、Input Action Manager、EventSystem | `Assets/CampReadyXR/Common/Prefabs/XR Interaction Setup.prefab` |
+| 公共输入动作 | `Assets/CampReadyXR/Common/Input/XRI Default Input Actions.inputactions` |
 | XRI 层和 OpenXR 项目配置 | `Assets/XRI/Settings/`、`Assets/XR/Settings/` |
-| T00 验证场景 | `Assets/CampReadyXR/Scenes/T00_XR_Base_Test.unity` |
+| T00 验证场景 | `Assets/CampReadyXR/Common/Scenes/T00_XR_Base_Test.unity` |
 | 可选编辑器模拟器 | `Assets/Samples/XR Interaction Toolkit/2.5.4/XR Device Simulator/` |
 
 将公共 Rig 与 XR Interaction Setup 一起放入模块场景。若 Setup 带示例 Rig，在场景实例中禁用该示例 Rig，保留其 Manager 与 EventSystem。每个模块场景只启用一个 XR Origin、一个 Main Camera 和一个 Audio Listener。交互 UI 使用 World Space Canvas 和 `TrackedDeviceGraphicRaycaster`，由 EventSystem 上的 `XRUIInputModule` 接收控制器射线。
@@ -22,9 +22,9 @@ T00 已通过左右手直接抓取、射线抓取、释放、UI 点击、左摇�
 
 ### 公共地面与抓取防穿地
 
-1. 将 `Assets/CampReadyXR/Prefabs/CommonGround.prefab` 拖进模块场景。根节点是地面基准，默认表面位于 Y=0。调整子物体 `Ground Surface` 的 X/Z 尺寸和 Renderer 材质即可复用。调整厚度时同时调整子物体 Y，使地面上表面留在目标高度。保留启用、非 Trigger 的 BoxCollider。
+1. 将 `Assets/CampReadyXR/Common/Prefabs/CommonGround.prefab` 拖进模块场景。根节点是地面基准，默认表面位于 Y=0。调整子物体 `Ground Surface` 的 X/Z 尺寸和 Renderer 材质即可复用。调整厚度时同时调整子物体 Y，使地面上表面留在目标高度。保留启用、非 Trigger 的 BoxCollider。
 2. 公共 Rig 上现有的 CharacterController 和 XRI 连续移动共同处理虚拟玩家与地面的物理碰撞。保持地面 Layer 和玩家物理 Layer 可互相碰撞。此配置不改写头显与手柄的真实追踪位姿。
-3. 对需要防穿地的抓取物添加 `Assets/CampReadyXR/Common/GroundedGrabTransformer.cs`。对象需有 XR Grab Interactable、Rigidbody 和代表物体真实边界的 BoxCollider。将该 BoxCollider 赋给 `Physical Bounds`，指定水平地面的实体 Collider，并将组件加入 XR Grab Interactable 的 `Starting Single Grab Transformers`。使用 `Kinematic` 持握模式可以获得与 T00 一致的效果。物理层应允许实体碰撞；可选 `Grab Targets` 仅填放大后的抓取代理，实体 Collider 不填入此组。组件以指定地面的上表面作为统一高度基准。
+3. 对需要防穿地的抓取物添加 `Assets/CampReadyXR/Common/Scripts/GroundedGrabTransformer.cs`。对象需有 XR Grab Interactable、Rigidbody 和代表物体真实边界的 BoxCollider。将该 BoxCollider 赋给 `Physical Bounds`，指定水平地面的实体 Collider，并将组件加入 XR Grab Interactable 的 `Starting Single Grab Transformers`。使用 `Kinematic` 持握模式可以获得与 T00 一致的效果。物理层应允许实体碰撞；可选 `Grab Targets` 仅填放大后的抓取代理，实体 Collider 不填入此组。组件以指定地面的上表面作为统一高度基准。
 4. 实物放下后继续受 Rigidbody 和地面约束。I02 专用的零件归位、杆件约束和地钉吸附后的入地例外由 Assembly 自己维护。
 
 专项验证入口为 T00 场景和菜单 `CampReady XR > Test T00 Common Ground in XR Device Simulator`。人工可进入 Play Mode，用左手 W 在地面上移动，再选右手、按 G 抓住立方体，向地面按压和旋转，然后松开查看落地。
@@ -38,3 +38,5 @@ T00 已通过左右手直接抓取、射线抓取、释放、UI 点击、左摇�
 - I05 通过头显和双手世界位姿与模块自己的虚拟边界比较。真实 Quest 房间边界需单独验证。
 
 公共配置和地面功能已通过 XR Device Simulator 人工验收。Quest 3 的追踪、手柄交互及实际房间边界仍待真机验证。
+
+公共输入和 Interaction Setup 已纳入 Common。XRI Samples 中其余模型、预设及 XR Device Simulator 仍由公共基线维护。请直接使用本仓库资源，避免重复导入 Starter Assets 而生成同名 Input Actions 或 Setup Prefab。
