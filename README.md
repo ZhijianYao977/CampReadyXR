@@ -1,55 +1,23 @@
 # CampReady XR
 
-CampReady XR 是面向 Meta Quest 3 的帐篷体验课程项目。团队在同一个 Unity 工程中开发各 Interaction，通过 Common XR 共享追踪、控制器、交互和移动基础。
+CampReady XR 是面向 Meta Quest 3 的帐篷体验课程项目。五个 Interaction 在同一个 Unity 工程中开发，共用一套 Common XR。项目使用 **Unity 2022.3.60f1 LTS**，目标平台为 **Android / Meta Quest 3**，采用 OpenXR、URP 和全手柄输入。Package 版本以 [manifest.json](Packages/manifest.json) 和 [packages-lock.json](Packages/packages-lock.json) 为准。
 
-| Interaction | 内容 | 本基线状态 |
-| --- | --- | --- |
-| I01 | 产品选择 | 团队模块，待集成 |
-| I02 | 四步引导式帐篷组装 | Assembly V1.0 已通过人工 XR Device Simulator 验收 |
-| I03 | 进入帐篷 | 公共移动与传送可用，场景与落点待集成 |
-| I04 | 环境切换 | 团队模块，待集成 |
-| I05 | 空间边界探索 | 公共世界位姿可用，探索功能待集成 |
+## 模块导航
 
-## 开发环境
-
-Unity **2022.3.60f1 LTS**，目标平台 **Android / Meta Quest 3**，URP，OpenXR，全手柄输入。
-
-| Package | 锁定版本 |
+| 模块 | 当前状态 |
 | --- | --- |
-| XR Interaction Toolkit | 2.5.4 |
-| OpenXR Plugin | 1.14.1 |
-| Input System | 1.11.2 |
-| XR Plug-in Management | 4.4.0 |
-| Universal RP | 14.0.12 |
-| XR Core Utilities | 2.5.1 |
+| [Common XR](Assets/CampReadyXR/Common/README.md) | 公共 Rig、输入、移动与地面碰撞已通过模拟器验收 |
+| [I01 产品选择](Assets/CampReadyXR/I01_ProductSelection/README.md) | 目录就绪，功能待开发 |
+| [I02 四步帐篷组装](Assets/CampReadyXR/Assembly/README.md) | Assembly V1.0 已通过人工模拟器验收 |
+| [I03 进入帐篷](Assets/CampReadyXR/I03_EnterTent/README.md) | 公共移动与传送可用，场景和落点待开发 |
+| [I04 环境切换](Assets/CampReadyXR/I04_EnvironmentSwitch/README.md) | 目录就绪，功能待开发 |
+| [I05 空间边界探索](Assets/CampReadyXR/I05_SpatialBoundary/README.md) | 公共世界位姿可用，边界交互待开发 |
 
-Starter Assets 和 XR Device Simulator 是工程内的 XRI 2.5.4 Samples。完整依赖由 [manifest.json](Packages/manifest.json) 和 [packages-lock.json](Packages/packages-lock.json) 锁定。
+从 `main` 克隆，用 Unity Hub 的 **Add project from disk** 打开仓库根目录，等待 Package Manager 恢复依赖。当前基线无需 Git LFS。公共测试从 [T00](Assets/CampReadyXR/Scenes/T00_XR_Base_Test.unity) 开始，组装测试从 [I02](Assets/CampReadyXR/Scenes/I02_Assembly.unity) 开始。具体操作见各模块 README。
 
-## 克隆并打开
+## 团队协作
 
-1. 在 GitHub 仓库页面的 **Code** 菜单复制 HTTPS 地址。按发布分支克隆，例如：
-
-   ```bash
-   git clone -b release/campready-xr-v1.0 <仓库-HTTPS-地址> CampReadyXR
-   ```
-
-   发布 PR 合并后，以团队确认的 `main` 为准。本基线当前资源使用普通 Git，克隆此版本无需 Git LFS。
-2. 在 Unity Hub 安装 **2022.3.60f1**。需要 Android 部署的成员同时安装 **Android Build Support**、**Android SDK & NDK Tools**、**OpenJDK**。
-3. 在 Unity Hub 选择 **Add project from disk**，打开克隆的项目根目录。首次打开等待 Package Manager 按锁文件恢复依赖，并由 Unity 生成本机 Library。
-4. 编辑器测试打开 [T00_XR_Base_Test](Assets/CampReadyXR/Scenes/T00_XR_Base_Test.unity) 或 [I02_Assembly](Assets/CampReadyXR/Scenes/I02_Assembly.unity)，进入 Play Mode，聚焦 Game 视图。T/Y 选左右手，G 模拟 Grip，鼠标左键模拟 Trigger。详细键位与自动回归菜单见模块文档。
-
-## 目录与分工
-
-- [Common XR](Assets/CampReadyXR/Common/README.md) 说明公共 Rig、地面、防穿地组件和场景接入。
-- [I02 Assembly](Assets/CampReadyXR/Assembly/README.md) 说明四步流程、模型状态、Reset 和后续模块对接。
-- `Assets/CampReadyXR/Scenes/` 保存 T00、I02 和后续模块场景；`Prefabs/` 保存公共 Prefab；`Settings/` 保存材质和 URP 设置。
-- `Assets/Samples/` 保存已导入的 XRI 依赖资源；`Assets/XR/`、`Assets/XRI/`、`Packages/`、`ProjectSettings/` 保存共享配置。
-
-## 团队 Git 规则
-
-- 从团队确认的基线建立 `feature/i01-...` 等分支，小步提交，使用 Pull Request 合并。优先让不同成员修改各自的场景和模块目录。
-- Unity 资源要与其 `.meta` 一起提交。移动或重命名共享资源时保留 GUID。提交前检查 `git status`、暂存差异和是否误加生成文件。
-- 公共 Rig、Input Actions、交互层、OpenXR、URP 和包版本改动需与组员协调，再用 T00 回归。场景仅启用一套 Rig、Main Camera 和 Audio Listener。保持 Floor 追踪和单位比例。
-- `Library`、`Temp`、`Obj`、`Logs`、`UserSettings`、IDE 缓存和构建产物留在本地。常规分支通过 PR 合并，保留队友提交。
-
-Common XR V1.0、I02 Assembly V1.0 和公共地面防穿模已通过人工模拟器验收。Quest 3 真机输入、Floor 校准和完整项目集成仍待团队验收。
+- 每个模块从最新 `origin/main` 建立自己的功能分支，例如 `feature/i01-product-selection`。通过 Pull Request 合入 `main`，由整合负责人审查。多人共同开发一个模块时，也按任务建分支。
+- 模块成员在自己的目录中添加场景、Prefab、脚本和资源，并维护该目录的 README。提交 Unity 资源时一并提交其 `.meta`。现有 I02 和 T00 场景继续使用原路径。
+- 根 README 由整合负责人维护项目总览和模块导航。修改公共 XR、共享 Prefab、Input Actions、交互层、`Packages/`、`ProjectSettings/` 或根级 Git 配置时，在 PR 说明改动和跨模块影响，由整合负责人审查，并按影响范围回归 T00 或相关模块。
+- 由整合负责人协调场景入口、跨模块数据和最终发布。各模块的新功能、操作说明和验收记录写进自己的 README。
