@@ -136,3 +136,21 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# CampReady XR additional local exclusions
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+[Mm]emory[Cc]aptures/
+[Rr]ecordings/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.keystore
+*.jks
+/XR_BASE_PROJECT_REPORT.md
