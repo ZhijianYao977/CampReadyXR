@@ -7,17 +7,19 @@ CampReady XR 是面向 Meta Quest 3 的帐篷体验课程项目。五个 Interac
 | 模块 | 当前状态 |
 | --- | --- |
 | [Common XR](Assets/CampReadyXR/Common/README.md) | 公共 Rig、输入、移动与地面碰撞已通过模拟器验收 |
-| [I01 产品选择](Assets/CampReadyXR/I01_ProductSelection/README.md) | 目录就绪，功能待开发 |
-| [I02 四步帐篷组装](Assets/CampReadyXR/Assembly/README.md) | Assembly V1.0 已通过人工模拟器验收 |
-| [I03 进入帐篷](Assets/CampReadyXR/I03_EnterTent/README.md) | 公共移动与传送可用，场景和落点待开发 |
-| [I04 环境切换](Assets/CampReadyXR/I04_EnvironmentSwitch/README.md) | 目录就绪，功能待开发 |
-| [I05 空间边界探索](Assets/CampReadyXR/I05_SpatialBoundary/README.md) | 公共世界位姿可用，边界交互待开发 |
+| [Integration](Assets/CampReadyXR/Integration/README.md) | 由整合负责人维护导航、共享审查和集成验收 |
+| [I01 产品选择](Assets/CampReadyXR/Modules/I01_ChooseTent/README.md) | 目录就绪，功能待开发 |
+| [I02 四步帐篷组装](Assets/CampReadyXR/Modules/I02_Assembly/README.md) | Assembly V1.0 已通过人工模拟器验收 |
+| [I03 进入帐篷](Assets/CampReadyXR/Modules/I03_EnterTent/README.md) | 公共移动与传送可用，场景和落点待开发 |
+| [I04 环境切换](Assets/CampReadyXR/Modules/I04_Environment/README.md) | 目录就绪，功能待开发 |
+| [I05 空间边界探索](Assets/CampReadyXR/Modules/I05_SpaceBoundary/README.md) | 公共世界位姿可用，边界交互待开发 |
 
-从 `main` 克隆，用 Unity Hub 的 **Add project from disk** 打开仓库根目录，等待 Package Manager 恢复依赖。当前基线无需 Git LFS。公共测试从 [T00](Assets/CampReadyXR/Scenes/T00_XR_Base_Test.unity) 开始，组装测试从 [I02](Assets/CampReadyXR/Scenes/I02_Assembly.unity) 开始。具体操作见各模块 README。
+从 `main` 克隆，用 Unity Hub 的 **Add project from disk** 打开仓库根目录，等待 Package Manager 恢复依赖。当前基线无需 Git LFS。公共测试从 [T00](Assets/CampReadyXR/Common/Scenes/T00_XR_Base_Test.unity) 开始，组装测试从 [I02](Assets/CampReadyXR/Modules/I02_Assembly/Scenes/I02_Assembly.unity) 开始。具体操作见各模块 README。
 
 ## 团队协作
 
 - 每个模块从最新 `origin/main` 建立自己的功能分支，例如 `feature/i01-product-selection`。通过 Pull Request 合入 `main`，由整合负责人审查。多人共同开发一个模块时，也按任务建分支。
-- 模块成员在自己的目录中添加场景、Prefab、脚本和资源，并维护该目录的 README。提交 Unity 资源时一并提交其 `.meta`。现有 I02 和 T00 场景继续使用原路径。
+- 模块成员在 `Assets/CampReadyXR/Modules/` 下自己的目录中添加场景、Prefab、脚本和资源，并维护该目录的 README。提交 Unity 资源时一并提交其 `.meta`。T00 在 `Common/Scenes/`，I02 在 `Modules/I02_Assembly/Scenes/`。
 - 根 README 由整合负责人维护项目总览和模块导航。修改公共 XR、共享 Prefab、Input Actions、交互层、`Packages/`、`ProjectSettings/` 或根级 Git 配置时，在 PR 说明改动和跨模块影响，由整合负责人审查，并按影响范围回归 T00 或相关模块。
 - 由整合负责人协调场景入口、跨模块数据和最终发布。各模块的新功能、操作说明和验收记录写进自己的 README。
+- 提交前运行 `pwsh -File Tools/Test-ModuleScope.ps1 -Module I03`（换成自己的模块编号）。[Integration 说明](Assets/CampReadyXR/Integration/README.md)列出了 CODEOWNERS 模板和分支保护设置。

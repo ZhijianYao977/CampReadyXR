@@ -1,0 +1,26 @@
+# Template only. Copy to .github/CODEOWNERS after assigning actual repository owners.
+# Replace each Chinese role label with the real @user or @org/team that has write access.
+# Uncomment the assigned lines. Do not leave a role label in the active file.
+# /.github/ 整合负责人
+# /Tools/ 整合负责人
+# /README.md 整合负责人
+# /.gitignore 整合负责人
+# /.gitattributes 整合负责人
+# /Packages/ 整合负责人
+# /ProjectSettings/ 整合负责人
+# /Assets/XR.meta 整合负责人
+# /Assets/XRI.meta 整合负责人
+# /Assets/XR/ 整合负责人
+# /Assets/XRI/ 整合负责人
+# /Assets/Samples/ 整合负责人
+# /Assets/CampReadyXR/Common/ 整合负责人
+# /Assets/CampReadyXR/Common.meta 整合负责人
+# /Assets/CampReadyXR/Integration/ 整合负责人
+# /Assets/CampReadyXR/Integration.meta 整合负责人
+# /Assets/CampReadyXR/Modules.meta 整合负责人
+# /Assets/CampReadyXR/Modules/*.meta 整合负责人
+# /Assets/CampReadyXR/Modules/I01_ChooseTent/ I01负责人
+# /Assets/CampReadyXR/Modules/I02_Assembly/ I02负责人
+# /Assets/CampReadyXR/Modules/I03_EnterTent/ I03负责人
+# /Assets/CampReadyXR/Modules/I04_Environment/ I04负责人
+# /Assets/CampReadyXR/Modules/I05_SpaceBoundary/ I05负责人
