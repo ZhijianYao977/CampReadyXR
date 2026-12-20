@@ -6,7 +6,7 @@
 
 各 Interaction 将自己新增的场景、脚本、Prefab、模型和材质放在对应的 `Modules/I0x_...` 目录，按实际需要增加子目录。复用 `Common` 的 Rig、输入和地面。模块间的导航、共享配置变更和最终构建场景列表由整合负责人在 PR 中审查。官方 Samples 与 Unity 的 `Assets/XR`、`Assets/XRI` 设置仍按现有规则维护。
 
-运行 **CampReady XR > Verify Module Scene Wiring** 可核对公共依赖、T00/I02 场景引用和模拟器测试菜单。交互验收使用各模块 README 里的入口。
+运行 **CampReady XR > Verify Module Scene Wiring** 可核对五个统一编号的模块目录及 README、公共依赖、T00/I02 场景引用和模拟器测试菜单。交互验收使用各模块 README 里的入口。
 
 ## GitHub 审查配置
 
