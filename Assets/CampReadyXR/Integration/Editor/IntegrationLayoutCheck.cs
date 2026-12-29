@@ -17,6 +17,14 @@ public static class IntegrationLayoutCheck
     public static void Verify()
     {
         Require(!EditorApplication.isPlayingOrWillChangePlaymode, "Verify module wiring in Edit Mode.");
+        var modules = new[] { "I01_ChooseTent", "I02_Assembly", "I03_Manipulation", "I04_Environment", "I05_SpaceBoundary" };
+        foreach (var module in modules)
+        {
+            var path = "Assets/CampReadyXR/Modules/" + module;
+            Require(AssetDatabase.IsValidFolder(path), "Missing module folder: " + path);
+            Require(AssetDatabase.LoadMainAssetAtPath(path + "/README.md") != null, "Missing module README: " + path);
+        }
+
         var actions = AssetDatabase.LoadAssetAtPath<InputActionAsset>(CommonXRBaselineSetup.ActionsPath);
         Require(actions != null, "Common input asset did not load.");
 
@@ -39,7 +47,7 @@ public static class IntegrationLayoutCheck
         RequireMenu(typeof(AssemblySimulatorRegression), nameof(AssemblySimulatorRegression.Start));
         CheckScene(CommonXRBaselineSetup.ScenePath, actions, false);
         CheckScene(AssemblySimulatorRegression.ScenePath, actions, true);
-        Debug.Log("CAMPREADY_MODULE_LAYOUT_OK: Common dependencies, T00 and I02 scene wiring, simulator and test menus.");
+        Debug.Log("CAMPREADY_MODULE_LAYOUT_OK: Five module folders and READMEs, Common dependencies, T00 and I02 scene wiring, simulator and test menus.");
     }
 
     static void CheckScene(string path, InputActionAsset actions, bool assembly)

@@ -12,7 +12,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Run this script from a CampReady XR clone.' }
 $directories = @{
     I01 = 'I01_ChooseTent'
     I02 = 'I02_Assembly'
-    I03 = 'I03_EnterTent'
+    I03 = 'I03_Manipulation'
     I04 = 'I04_Environment'
     I05 = 'I05_SpaceBoundary'
 }

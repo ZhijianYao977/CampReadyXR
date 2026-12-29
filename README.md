@@ -10,11 +10,13 @@ CampReady XR 是面向 Meta Quest 3 的帐篷体验课程项目。五个 Interac
 | [Integration](Assets/CampReadyXR/Integration/README.md) | 由整合负责人维护导航、共享审查和集成验收 |
 | [I01 产品选择](Assets/CampReadyXR/Modules/I01_ChooseTent/README.md) | 目录就绪，功能待开发 |
 | [I02 四步帐篷组装](Assets/CampReadyXR/Modules/I02_Assembly/README.md) | Assembly V1.0 已通过人工模拟器验收 |
-| [I03 进入帐篷](Assets/CampReadyXR/Modules/I03_EnterTent/README.md) | 公共移动与传送可用，场景和落点待开发 |
+| [I03 物品操作](Assets/CampReadyXR/Modules/I03_Manipulation/README.md) | 目录就绪；组员本地开发中，尚未接入主工程 |
 | [I04 环境切换](Assets/CampReadyXR/Modules/I04_Environment/README.md) | 目录就绪，功能待开发 |
 | [I05 空间边界探索](Assets/CampReadyXR/Modules/I05_SpaceBoundary/README.md) | 公共世界位姿可用，边界交互待开发 |
 
 从 `main` 克隆，用 Unity Hub 的 **Add project from disk** 打开仓库根目录，等待 Package Manager 恢复依赖。当前基线无需 Git LFS。公共测试从 [T00](Assets/CampReadyXR/Common/Scenes/T00_XR_Base_Test.unity) 开始，组装测试从 [I02](Assets/CampReadyXR/Modules/I02_Assembly/Scenes/I02_Assembly.unity) 开始。具体操作见各模块 README。
+
+进入帐篷不再作为独立交互模块；进入帐篷所需的移动继续由 Common XR 提供。
 
 ## 团队协作
 
