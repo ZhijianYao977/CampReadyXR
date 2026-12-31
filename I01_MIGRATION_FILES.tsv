@@ -1,0 +1,106 @@
+state	path	bytes
+M	Assets/CampReadyXR/Modules/I01_ChooseTent/README.md	2404
+M	PROJECT_STATUS.md	5876
+M	Packages/manifest.json	1718
+M	Packages/packages-lock.json	11025
+M	README.md	3103
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Cloud Up Pro.png	2215
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Cloud Up Pro.png.meta	3336
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/CloudUpPro.asset	3984
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/CloudUpPro.asset.meta	189
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Front Three-way Hub.asset	107100
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Front Three-way Hub.asset.meta	188
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Front leg.asset	66938
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Front leg.asset.meta	188
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Front leg.prefab	3055
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Front leg.prefab.meta	154
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Hub Finish.mat	2196
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Hub Finish.mat.meta	188
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Inner Boundary.asset	58679
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Inner Boundary.asset.meta	188
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Pole Alloy.mat	2196
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Pole Alloy.mat.meta	188
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Spine segment.asset	66912
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Spine segment.asset.meta	188
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Spine segment.prefab	3047
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Spine segment.prefab.meta	154
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Three-way hub.prefab	3052
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/CloudUpPro/Three-way hub.prefab.meta	154
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/ComingSoon.asset	1176
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/ComingSoon.asset.meta	189
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/Preview.mat	3618
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Data/Preview.mat.meta	188
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Editor.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Editor/I01MigrationCheck.cs	746
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Editor/I01MigrationCheck.cs.meta	243
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Editor/Phase1Regression.cs	19383
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Editor/Phase1Regression.cs.meta	243
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Editor/Phase1Setup.cs	1653
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Editor/Phase1Setup.cs.meta	243
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Editor/Phase1VisualLayout.cs	591
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Editor/Phase1VisualLayout.cs.meta	243
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models/ReferenceTentAssets.asset	11421817
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models/ReferenceTentAssets.asset.meta	224
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models/SourceShaders.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models/SourceShaders/TentGround.shader	1429
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models/SourceShaders/TentGround.shader.meta	204
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models/SourceShaders/TentNet.shader	2964
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models/SourceShaders/TentNet.shader.meta	204
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models/SourceShaders/TentSky.shader	1744
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models/SourceShaders/TentSky.shader.meta	204
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models/SourceShaders/TentWoven.shader	2350
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Models/SourceShaders/TentWoven.shader.meta	204
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Resources.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Resources/CampReady Status Check.png	765
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Resources/CampReady Status Check.png.meta	282
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Resources/CampReady Status Icons.asset	1137
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Resources/CampReady Status Icons.asset.meta	182
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Resources/CampReady Status Sprite.mat	825
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Resources/CampReady Status Sprite.mat.meta	182
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scenes.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scenes/I01_ProductUI.unity	33121
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scenes/I01_ProductUI.unity.meta	155
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scripts.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scripts/CampReadyApp.cs	1900
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scripts/CampReadyApp.cs.meta	243
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scripts/CampReadyButtonFrame.cs	540
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scripts/CampReadyButtonFrame.cs.meta	243
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scripts/CampReadyModel.cs	815
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scripts/CampReadyModel.cs.meta	243
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scripts/CampReadyProduct.cs	2420
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scripts/CampReadyProduct.cs.meta	243
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scripts/CampReadyView.cs	17609
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/Scripts/CampReadyView.cs.meta	243
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Fonts.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Fonts/LiberationSans - OFL.txt	4469
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Fonts/LiberationSans - OFL.txt.meta	177
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Fonts/LiberationSans.ttf	350200
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Fonts/LiberationSans.ttf.meta	414
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/Fonts & Materials.meta	191
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset	535372
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta	179
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/Fonts & Materials/LiberationSans SDF.asset	2256862
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/Fonts & Materials/LiberationSans SDF.asset.meta	179
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/LineBreaking Following Characters.txt	269
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/LineBreaking Following Characters.txt.meta	179
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/LineBreaking Leading Characters.txt	95
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/LineBreaking Leading Characters.txt.meta	179
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/Style Sheets.meta	191
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/Style Sheets/Default Style Sheet.asset	4953
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/Style Sheets/Default Style Sheet.asset.meta	181
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/TMP Settings.asset	1623
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Resources/TMP Settings.asset.meta	179
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Shaders.meta	172
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Shaders/TMP_SDF-Mobile.shader	7674
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Shaders/TMP_SDF-Mobile.shader.meta	204
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Shaders/TMP_Sprite.shader	2673
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Shaders/TMP_Sprite.shader.meta	204
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Shaders/TMPro_Properties.cginc	2843
+untracked	Assets/CampReadyXR/Modules/I01_ChooseTent/TMPResources/Shaders/TMPro_Properties.cginc.meta	204
+untracked	I01_MIGRATION_RESULT.md	2915
+untracked	I01_MIGRATION_FILES.tsv	self

@@ -35,6 +35,7 @@
     "com.unity.xr.interaction.toolkit": "2.5.4",
     "com.unity.xr.openxr": "1.14.1",
     "com.unity.inputsystem": "1.11.2",
-    "com.unity.xr.management": "4.4.0"
+    "com.unity.xr.management": "4.4.0",
+    "com.unity.textmeshpro": "3.0.6"
   }
 }

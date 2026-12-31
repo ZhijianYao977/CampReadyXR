@@ -19,3 +19,24 @@
 - 再次通过 GitHub API 核对四个远程分支，均未新增提交；main 仍为 a430d8f。
 - 提交仅含模块定义调整：I03 占位目录及原 meta、相关 README、Integration 检查、模块范围脚本、CODEOWNERS 示例、团队上手指南及本次状态记录。I02 仅修正文档；Assembly、UI、Common XR 功能与 Packages/ProjectSettings 保持不变。
 - 本文件此前未跟踪。此次仅将模块调整记录纳入 Git；本地既有历史与 UI 开发进度保留在工作区，不纳入此次提交。PDF、UI 开发成果、日志及临时文件均排除。
+
+## I01 功能分支定向迁移（本轮）
+
+- 工作目录 C:/dev/Codex/Projects/CampReady_I01_Integration，分支 feature/i01-product-ui，基于实时远端 main 115e999667cfebd7d1971806c1b38f3845ecb9fe。此为独立克隆，不切换或清理原主工程工作区。
+- 原 CampReady_Phase1_UI 独立副本、原主工程未提交 PROJECT_STATUS.md 和未跟踪文件完整保留。本记录只更新新功能分支，不改旧文档。
+- 从副本迁入 I01 已完成功能及最新视觉修复：主菜单、产品页、两路线、四配色、Coming Soon、产品事件、World Space UI 与 Common 射线 Trigger。meta/GUID 保留。
+- 只逐项新增 TMP 3.0.6 及对应锁条目，不覆盖 Packages/ProjectSettings；不改 Common、I02 或其他成员实现。保留 I03_Manipulation，不导入 I03_EnterTent。两个大型环境资源库未导入，无需为本次小型资源新增 LFS 规则。
+- 当前阶段：本地迁移已实施，编译及定向验证进行中；不视为已提交、已推送或已合入 main。最终验证以本节后续结果和 I01_MIGRATION_RESULT.md 为准。
+- 暂缓模型／材质恢复，不开发其他模块，不构建 APK，不 commit/push/PR/merge。
+
+### 本轮迁移验证完成
+
+- Unity 2022.3.60f1 编译与 I01 定向模拟通过：CAMPREADY_MODULE_LAYOUT_OK、I01_MIGRATION_COMPATIBILITY_PASS、PHASE1_UI_SIMULATOR_PASS。覆盖五模块最新目录、Common/T00/I02接线、唯一Rig/Camera/EventSystem、双手Trigger、两路线、四配色、Coming Soon、产品事件与返回。
+- 原副本与原主工程的资源、Packages、ProjectSettings及根文件保护快照核对一致。原主工程仍在原分支，未提交进度修改和PDF保留。
+- Unity首次导入自动补全Renderer内置Shader引用及ShaderGraph设置，已保存证据并从本轮变更排除，恢复新克隆初始字节；无需改变公共渲染设计。最终Common、I02、I03_Manipulation、I04、I05、Integration及ProjectSettings保持基点原样。
+- Package锁文件仅增加TMP 3.0.6条目，所有原有锁条目逐项相同。所有迁入meta GUID保留。模型及材质仅搬运已有成果，没有继续恢复或重制。
+- Git状态：已在feature/i01-product-ui完成本地迁移与验证，所有改动待审、未暂存／commit／push／PR，尚未合入main。详细文件清单与验证见I01_MIGRATION_RESULT.md及I01_MIGRATION_FILES.tsv。
+
+## I01 迁移验收与版本保存
+
+用户已验收本轮迁移，授权在 feature/i01-product-ui 提交并推送现有 I01 成果。前文未提交表述为迁移验收时快照。本次提交限 I01、TMP 3.0.6 与相关文档；无缓存、构建、个人配置、敏感凭据或其他模块变更。提交后继续模型／材质恢复，其新增修改另待验收，不随本次版本保存提交。

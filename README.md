@@ -8,7 +8,7 @@ CampReady XR 是面向 Meta Quest 3 的帐篷体验课程项目。五个 Interac
 | --- | --- |
 | [Common XR](Assets/CampReadyXR/Common/README.md) | 公共 Rig、输入、移动与地面碰撞已通过模拟器验收 |
 | [Integration](Assets/CampReadyXR/Integration/README.md) | 由整合负责人维护导航、共享审查和集成验收 |
-| [I01 产品选择](Assets/CampReadyXR/Modules/I01_ChooseTent/README.md) | 目录就绪，功能待开发 |
+| [I01 产品选择](Assets/CampReadyXR/Modules/I01_ChooseTent/README.md) | 已迁入当前 I01 功能分支，主菜单／产品页验证结果见模块 README；尚未合入 main |
 | [I02 四步帐篷组装](Assets/CampReadyXR/Modules/I02_Assembly/README.md) | Assembly V1.0 已通过人工模拟器验收 |
 | [I03 物品操作](Assets/CampReadyXR/Modules/I03_Manipulation/README.md) | 目录就绪；组员本地开发中，尚未接入主工程 |
 | [I04 环境切换](Assets/CampReadyXR/Modules/I04_Environment/README.md) | 目录就绪，功能待开发 |
