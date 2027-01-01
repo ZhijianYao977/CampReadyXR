@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4021fd1136ae1fe42a6cc6f7eaaf351d, type: 3}
+  m_Name: CloudUpPro
+  m_EditorClassIdentifier: 
+  id: cloud-up-pro
+  displayName: Cloud Up Pro
+  thumbnail: {fileID: 21300000, guid: 271b99d4f60c37d43846309f38944f2d, type: 3}
+  modelPrefab: {fileID: 0}
+  sceneModelId: cloud-up-pro
+  colorways:
+  - id: sand-khaki
+    label: Sand Khaki
+    swatch: {r: 0.6392157, g: 0.60784316, b: 0.5019608, a: 1}
+    referencePalette: 0
+    materials: []
+  - id: ivory-brick
+    label: Ivory Brick
+    swatch: {r: 0.8156863, g: 0.8039216, b: 0.75686276, a: 1}
+    referencePalette: 1
+    materials: []
+  - id: olive
+    label: Olive
+    swatch: {r: 0.3529412, g: 0.4117647, b: 0.28235295, a: 1}
+    referencePalette: 2
+    materials: []
+  - id: slate-blue
+    label: Slate Blue
+    swatch: {r: 0.27450982, g: 0.34901962, b: 0.40392157, a: 1}
+    referencePalette: 3
+    materials: []
+  defaultColor: sand-khaki
+  specifications:
+  - label: "Model L \xD7 W \xD7 H"
+    value: "2.17 \xD7 1.36 \xD7 1.12 m"
+  - label: Capacity
+    value: 
+  - label: Weight
+    value: 
+  - label: Waterproof rating
+    value: 
+  modelMetres: {x: 1.36, y: 1.115, z: 2.17}
+  groundOffset: {x: 0, y: 0, z: 0}
+  outsideEye: {x: 1.46, y: 1.52, z: -3.11}
+  insideEye: {x: 0.072, y: 0.46829996, z: -0.77500004}
+  interiorBoundary: {fileID: 4300000, guid: ae8afb76972fc904d9c383e6c4363b69, type: 2}
+  boundaryDistance: 0.075
+  boundaryHysteresis: 0.015
+  parts:
+  - id: front-leg
+    label: Front leg
+    connectorType: front-hub-leg
+    prefab: {fileID: 3663572299745159288, guid: 000b271505aff934689878ae3a23b279, type: 3}
+    mesh: {fileID: 4300000, guid: 171141b860385b04e9b08d04090a6bb2, type: 2}
+    material: {fileID: 2100000, guid: 166f9cefacdd87244b65daaebb55d902, type: 2}
+    position: {x: -0.43, y: 0.732, z: -0.15}
+    angles: {x: 0, y: 90, z: 0}
+    socketTip: {x: 0.025671301, y: 0.09756919, z: 0.24162145}
+    colliderCenter: {x: 0.00006469153, y: 0.00064150617, z: -0.0019297227}
+    colliderSize: {x: 0.107777566, y: 0.2604177, z: 0.50534075}
+  - id: spine
+    label: Spine segment
+    connectorType: spine-ferrule
+    prefab: {fileID: 1958992570180532090, guid: 0e0895f35d96e28469a52d3db4d77b0a, type: 3}
+    mesh: {fileID: 4300000, guid: 72fad0d2183e76142a6a1dd92b33bc4b, type: 2}
+    material: {fileID: 2100000, guid: 166f9cefacdd87244b65daaebb55d902, type: 2}
+    position: {x: -0.29, y: 0.725, z: 0.2}
+    angles: {x: 0, y: 61, z: 0}
+    socketTip: {x: 0, y: 0.077399775, z: 0.22233641}
+    colliderCenter: {x: 0, y: 0.00046841055, z: -0.0015284121}
+    colliderSize: {x: 0.055592, y: 0.21945287, z: 0.46593767}
+  - id: hub
+    label: Three-way hub
+    connectorType: hub-body
+    prefab: {fileID: 6310882339806816423, guid: c8e18b9549fa3314f8758cd0b4fa0cab, type: 3}
+    mesh: {fileID: 4300000, guid: e5b5f7265467ec548994b08314b52aa7, type: 2}
+    material: {fileID: 2100000, guid: 56597e75d94dbd9478fb7f318c832204, type: 2}
+    position: {x: 0.3, y: 0.737, z: 0.2}
+    angles: {x: 0, y: -90, z: 0}
+    socketTip: {x: 0, y: 0, z: 0}
+    colliderCenter: {x: -0.004752865, y: -0.027738042, z: -0.111239776}
+    colliderSize: {x: 0.12655066, y: 0.12076053, z: 0.25267506}
+  connection:
+    connectorMesh: {fileID: 4300000, guid: e5b5f7265467ec548994b08314b52aa7, type: 2}
+    connectorMaterial: {fileID: 2100000, guid: 56597e75d94dbd9478fb7f318c832204, type: 2}
+    acceptedType: front-hub-leg
+    partLabel: front leg
+    connectorLabel: three-way hub
+    position: {x: 0.28, y: 0.737, z: -0.11}
+    outward: {x: -1, y: 0, z: 0}
+    positionTolerance: 0.045
+    angularTolerance: 14
+    approachDistance: 0.2
+  productReady: 1
+  campingReady: 1
+  interiorReady: 1
+  componentsReady: 1
+  assemblyReady: 1

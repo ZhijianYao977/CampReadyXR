@@ -1,0 +1,2 @@
+using UnityEngine;using UnityEngine.UI;using UnityEngine.EventSystems;
+public sealed class CampReadyButtonFrame:MonoBehaviour,IPointerEnterHandler,IPointerExitHandler{public Image border;public bool selected;bool hovered;public void Refresh(){if(border)border.color=selected||hovered?new Color32(101,230,242,255):new Color32(116,149,159,230);}public void OnPointerEnter(PointerEventData e){if(!GetComponent<Button>().IsInteractable())return;hovered=true;Refresh();}public void OnPointerExit(PointerEventData e){hovered=false;Refresh();}}
