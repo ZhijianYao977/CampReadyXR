@@ -1,0 +1,199 @@
+{
+  "parts": [
+    {
+      "name": "Lifted vent rain hood",
+      "mesh": "8341250236320729371",
+      "material": "6557873309336116075"
+    },
+    {
+      "name": "Door tension buckle",
+      "mesh": "-6143459589365277874",
+      "material": "2789212040562899182"
+    },
+    {
+      "name": "Inner mesh-to-fabric seams",
+      "mesh": "-7518287824226809524",
+      "material": "4909646044432532195"
+    },
+    {
+      "name": "Guy-out webbing and short loops",
+      "mesh": "-5780943266975296581",
+      "material": "2343477031386995770"
+    },
+    {
+      "name": "Vestibule surround with actual door and vent apertures",
+      "mesh": "-842750362943258964",
+      "material": "6557873309336116075"
+    },
+    {
+      "name": "Separate ground pegs with hooks",
+      "mesh": "-3504494162935883243",
+      "material": "8734994457514658099"
+    },
+    {
+      "name": "Sloping front door panel",
+      "mesh": "5196828329356409701",
+      "material": "6557873309336116075"
+    },
+    {
+      "name": "Continuous tapered rainfly",
+      "mesh": "4292851819448649358",
+      "material": "6557873309336116075"
+    },
+    {
+      "name": "Pole tips and corner-seat eyelets",
+      "mesh": "-7666916198417168059",
+      "material": "2789212040562899182"
+    },
+    {
+      "name": "Fly sewn guy-out reinforcement patches",
+      "mesh": "8031498375104835980",
+      "material": "6557873309336116075"
+    },
+    {
+      "name": "Independent raised waterproof bathtub floor",
+      "mesh": "-8033056653177979646",
+      "material": "-4581402215621304480"
+    },
+    {
+      "name": "Continuous segmented bent aluminum poles",
+      "mesh": "-2945251412053814412",
+      "material": "8272185131327126360"
+    },
+    {
+      "name": "Sage ribbed sleeping pad",
+      "mesh": "-2614043551841673440",
+      "material": "-3200401926966568922"
+    },
+    {
+      "name": "Front and rear three-way hubs and ferrules",
+      "mesh": "3585160557543138348",
+      "material": "2789212040562899182"
+    },
+    {
+      "name": "Insect mesh crown right",
+      "mesh": "5599241788650900134",
+      "material": "8017576277416252752"
+    },
+    {
+      "name": "Lantern hanging cord and dark cap",
+      "mesh": "8036164156688725161",
+      "material": "2343477031386995770"
+    },
+    {
+      "name": "Vestibule zipper sliders and stake-out loop",
+      "mesh": "-769771170331266690",
+      "material": "2343477031386995770"
+    },
+    {
+      "name": "Groundsheet bound hem and corner loops",
+      "mesh": "-9199603995937400095",
+      "material": "2343477031386995770"
+    },
+    {
+      "name": "Reinforced bathtub top seams",
+      "mesh": "-725356625225956894",
+      "material": "-4581402215621304480"
+    },
+    {
+      "name": "Inner door see-through mesh panel",
+      "mesh": "-1347312355678349218",
+      "material": "8017576277416252752"
+    },
+    {
+      "name": "Rainfly hems and stitched seams",
+      "mesh": "8858672578704631659",
+      "material": "-8857573714358365022"
+    },
+    {
+      "name": "Suspension clips on actual curved pole centers",
+      "mesh": "2061888370694391176",
+      "material": "2343477031386995770"
+    },
+    {
+      "name": "Warm lantern diffuser",
+      "mesh": "3556522180999438047",
+      "material": "6131184990032592842"
+    },
+    {
+      "name": "Guyline tension sliders",
+      "mesh": "3487204411816376590",
+      "material": "2343477031386995770"
+    },
+    {
+      "name": "Inner door woven lower panel",
+      "mesh": "4652626940402385226",
+      "material": "4909646044432532195"
+    },
+    {
+      "name": "Braided lines under tension",
+      "mesh": "-8633258120687390631",
+      "material": "-3772929336787689863"
+    },
+    {
+      "name": "Insect mesh crown left",
+      "mesh": "-5105457974105928524",
+      "material": "8017576277416252752"
+    },
+    {
+      "name": "Fabric suspension loops and corner webbing",
+      "mesh": "-8654187253992799835",
+      "material": "2343477031386995770"
+    },
+    {
+      "name": "Arched inner door zip and perimeter tape",
+      "mesh": "3237574740880835607",
+      "material": "-2678812059695768077"
+    },
+    {
+      "name": "Vented net backing set behind opening",
+      "mesh": "6150656205833512018",
+      "material": "8017576277416252752"
+    },
+    {
+      "name": "Inner door zip pull",
+      "mesh": "6954829606563353276",
+      "material": "-2678812059695768077"
+    },
+    {
+      "name": "Mesh header above curved inner entry",
+      "mesh": "4255060830637026674",
+      "material": "8017576277416252752"
+    },
+    {
+      "name": "Vent edge tape and stiffener strap",
+      "mesh": "-8212925376143307011",
+      "material": "-8857573714358365022"
+    },
+    {
+      "name": "Sewn contrasting fly hem strip",
+      "mesh": "1184217245805688535",
+      "material": "-8857573714358365022"
+    },
+    {
+      "name": "Inner entry stationary fabric gussets",
+      "mesh": "-9105160103488899246",
+      "material": "4909646044432532195"
+    },
+    {
+      "name": "Inner lower woven panels",
+      "mesh": "-1976295415001546138",
+      "material": "4909646044432532195"
+    },
+    {
+      "name": "Separate under-tent groundsheet",
+      "mesh": "-2885912533791125094",
+      "material": "-1358056684618273313"
+    },
+    {
+      "name": "Ochre ribbed sleeping pad",
+      "mesh": "-891122658889689303",
+      "material": "4874906857641507116"
+    },
+    {
+      "name": "Vestibule door binding and curved zipper track",
+      "mesh": "869066738958012649",
+      "material": "-8857573714358365022"
+    }
+  ]
+}

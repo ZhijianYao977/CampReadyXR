@@ -182,20 +182,20 @@ public static class Phase1Regression
     static IEnumerator Verify(){
  yield return WaitFor(1f);var rig=One<XROrigin>();simulator=One<XRDeviceSimulator>();var app=One<CampReadyApp>();
  Require(One<EventSystem>().currentInputModule is XRUIInputModule,"Common XR UI input module");Require(One<Camera>()==Camera.main,"Single camera");One<AudioListener>();int outputs=0;app.ProductSelected+=value=>outputs++;
- System.IO.Directory.CreateDirectory("C:/dev/Codex/Logs/I01Migration/Screenshots");
- ParkHands(rig);yield return WaitFor(.3f);Capture("C:/dev/Codex/Logs/I01Migration/Screenshots/Main.png");yield return WaitFor(.5f);
+ System.IO.Directory.CreateDirectory("C:/dev/Codex/Logs/I01Materials/Screenshots");
+ ParkHands(rig);yield return WaitFor(.3f);Capture("C:/dev/Codex/Logs/I01Materials/Screenshots/Main.png");yield return WaitFor(.5f);
  yield return ClickUI("Camping Experience",rig,"Right",Key.Y);Require(app.CurrentPage==CampReadyApp.Page.Product,"Camping opens product page");
  yield return ClickUI("Olive",rig,"Right",Key.Y);Require(app.CurrentColor.id=="olive","Trigger selects Olive");
- foreach(var label in new[]{"Sand Khaki","Ivory Brick","Slate Blue","Olive"}){yield return ClickUI(label,rig,"Right",Key.Y);Require(app.CurrentColor.label==label,"Trigger color "+label);}
+ foreach(var label in new[]{"Sand Khaki","Ivory Brick","Slate Blue","Olive"}){yield return ClickUI(label,rig,"Right",Key.Y);Require(app.CurrentColor.label==label,"Trigger color "+label);ParkHands(rig);yield return WaitFor(.25f);Capture("C:/dev/Codex/Logs/I01Materials/Screenshots/Color-"+app.CurrentColor.id+".png");}
  yield return ClickUI("Continue",rig,"Right",Key.Y);Require(outputs==1,"Exactly one selection event");Require(app.LastSelection.productId=="cloud-up-pro"&&app.LastSelection.colorId=="olive","Selection output");
  Require(!UnityEngine.Object.FindObjectsOfType<Button>().Single(x=>x.name=="Second tent").interactable,"Coming Soon disabled");
- ParkHands(rig);UnityEngine.EventSystems.EventSystem.current.SetSelectedGameObject(null);yield return WaitFor(.2f);Capture("C:/dev/Codex/Logs/I01Migration/Screenshots/Product.png");yield return WaitFor(.5f);
+ ParkHands(rig);UnityEngine.EventSystems.EventSystem.current.SetSelectedGameObject(null);yield return WaitFor(.2f);Capture("C:/dev/Codex/Logs/I01Materials/Screenshots/Product.png");yield return WaitFor(.5f);
  yield return ClickUI("Switch Route",rig,"Left",Key.T);Require(app.CurrentRoute==CampReadyApp.Route.Assembly,"Left Trigger switches route");
  yield return ClickUI("Main Menu",rig,"Left",Key.T);Require(app.CurrentPage==CampReadyApp.Page.Main,"Return to menu");
  yield return ClickUI("Product & Assembly",rig,"Left",Key.T);Require(app.CurrentPage==CampReadyApp.Page.Product&&app.CurrentRoute==CampReadyApp.Route.Assembly,"Assembly route enters product page");
  Debug.Log("PHASE1_UI_SIMULATOR_PASS");EditorApplication.Exit(0);
  }
- static IEnumerator ClickUI(string name,XROrigin rig,string side,Key key){var button=UnityEngine.Object.FindObjectsOfType<Button>().Single(x=>x.name==name);if(side=="Right"?!simulator.manipulatingRightDevice:!simulator.manipulatingLeftDevice)yield return SelectHand(key);var controller=FindController(rig,side+" Controller");var ray=controller.GetComponentsInChildren<XRRayInteractor>(true).First(x=>x.name!="Teleport Interactor");var point=button.transform.TransformPoint(((RectTransform)button.transform).rect.center);yield return Aim(controller,ray,point-Vector3.forward*.6f,point,side);Capture("C:/dev/Codex/Logs/I01Migration/Screenshots/Hover-"+name.Replace(" ","-").Replace("&","and")+".png");InputSystem.QueueStateEvent(mouse,new MouseState().WithButton(MouseButton.Left));yield return WaitFor(.2f);InputSystem.QueueStateEvent(mouse,new MouseState());yield return WaitFor(.4f);}
+ static IEnumerator ClickUI(string name,XROrigin rig,string side,Key key){var button=UnityEngine.Object.FindObjectsOfType<Button>().Single(x=>x.name==name);if(side=="Right"?!simulator.manipulatingRightDevice:!simulator.manipulatingLeftDevice)yield return SelectHand(key);var controller=FindController(rig,side+" Controller");var ray=controller.GetComponentsInChildren<XRRayInteractor>(true).First(x=>x.name!="Teleport Interactor");var point=button.transform.TransformPoint(((RectTransform)button.transform).rect.center);yield return Aim(controller,ray,point-Vector3.forward*.6f,point,side);Capture("C:/dev/Codex/Logs/I01Materials/Screenshots/Hover-"+name.Replace(" ","-").Replace("&","and")+".png");InputSystem.QueueStateEvent(mouse,new MouseState().WithButton(MouseButton.Left));yield return WaitFor(.2f);InputSystem.QueueStateEvent(mouse,new MouseState());yield return WaitFor(.4f);}
 
 
     static void ParkHands(XROrigin rig){SetPose(FindController(rig,"Left Controller"),new Vector3(-.25f,.65f,.35f),Quaternion.identity,"Left");SetPose(FindController(rig,"Right Controller"),new Vector3(.25f,.65f,.35f),Quaternion.identity,"Right");}

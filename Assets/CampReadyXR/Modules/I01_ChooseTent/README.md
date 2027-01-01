@@ -19,3 +19,7 @@
 验证入口 I01MigrationCheck.Start 先执行现有 IntegrationLayoutCheck.Verify（五模块、Common 与 T00/I02 接线），再执行 Phase1Regression.Start（I01 定向模拟）。日志和新截图位于 C:/dev/Codex/Logs/I01Migration，不覆盖先前验证证据。运行方式使用 Unity 2022.3.60f1；未构建 APK。
 
 Continue 仍为产品选择事件，不自动启动尚未整合模块；材质保持已有简化 URP 表现，本轮不做模型／材质恢复。所有迁移变更等待确认，尚无 commit/push/PR。
+
+## 模型材质恢复待验收
+
+已保存UI基线提交64a7c60；后续恢复原39部件，按源材质转换为URP，灰色缺口由防雨罩／衬层补齐；外帐及包边独立配色，尺寸与UI不变。此部分尚未提交，详见根目录I01_MATERIAL_RESTORE.md；四配色截图及日志位于C:/dev/Codex/Logs/I01Materials。
