@@ -1,5 +1,69 @@
 # CampReady XR 项目状态
 
+## 当前统一状态（PR #5 整合基线）
+
+本节优先于后文历史快照。版本语义：**在 main 阅读本文时，I01 已随 PR #5 整合至本主工程基线；在 feature/i01-product-ui 审查期间，合并状态仍以 [PR #5](https://github.com/ZhijianYao977/CampReadyXR/pull/5) 实际状态为准。** 本记录随该 PR 生效，避免另行直接向 main 推送文档；最终合并提交由 PR 页面提供。
+
+### 技术基线与开发决定
+
+- Unity 2022.3.60f1 LTS（5f63fdee6d95）；URP 14.0.12、XRI 2.5.4、OpenXR 1.14.1、Input System 1.11.2、XR Management 4.4.0、TMP 3.0.6。完整版本以 manifest / lock 为准。本轮仅改文档，没有变更 Package 或 ProjectSettings。
+- 保留 CampReadyXR 主工程、Common XR V1.0、Assemble V1.0；Common / Modules / Integration 隔离，I03 为 I03_Manipulation，不恢复旧 I03_EnterTent。
+- I01 满足当前 MVP 视觉与功能要求，用户阶段性验收通过；暂不继续复杂织纹、透光、UI 排版、背景优化。保留 Part B 视觉风格、一款帐篷四配色及 Coming Soon，不引入大型环境库。
+- 项目长期规范见 AGENTS.md；与本机全局存储、认证及精确 Unity 规则兼容，全局配置未修改。当前任务授权的提交／推送／PR 合并属于后续开发，不改变早期“迁移时不提交”限制的历史语义。
+
+### 分维度验收与整合状态
+
+| 范围 | 功能实现 | 模拟验证 | 实机验收 | 主工程／团队整合 |
+| --- | --- | --- | --- | --- |
+| I01 UI 与帐篷展示 | MVP 完成；主菜单、两路线、四配色、输出事件、39 部件及 URP 材质，用户阶段性视觉验收通过 | 编译、双手 Trigger、唯一 XR 系统、路线／配色／事件／返回已通过 | 新 I01 UI／材质待 Quest 3 验收 | main 版本随 PR #5 纳入代码／资源／文档；跨模块导航与数据接入仍待整合 |
+| Common XR V1.0 | 共享 Rig、输入、抓取、移动、45°转向、传送、世界 UI、地面保护已实现 | 既有人工模拟验证通过；I01 迁移接线检查通过 | 用户确认队友首轮 Quest 3 测试暂未反馈明显问题；设备／APK／日期及逐项记录待补 | 主工程已存在并由 I01 复用；其他模块接入按任务审查 |
+| I02 Assemble V1.0 | 固定地钉、短杆连接、长杆撑内帐、扣雨披四阶段及重置／编辑器辅助已实现 | 既有人工模拟及迁移检查通过 | 与 Common 同轮首测暂未反馈明显问题；详细覆盖待补 | 主工程已有；保留固定参考帐篷，未接入 I01 选择数据 |
+| I03_Manipulation | 本仓库为统一目录；成员外部开发进度待确认 | 未对成员未导入成果作判断 | 待成员提供记录 | 未整合，不等于未开发 |
+| I04 / I05 | 有 Part B 候选及成员职责重叠，待统一比较 | 不将候选静态审查当运行验收 | 待对应实现验收 | 未整合，暂不重构 |
+| Integration | 已有布局／接线检查；I01 提供最小选择输出 | 既有兼容检查通过 | 完整体验链待后续验收 | 场景导航、数据生命周期、完成／重试接口待团队整合 |
+
+### I01 已实现与数据边界
+
+- 复用 Part B UI 工厂／产品数据，TMP 3.0.6 World Space UI、深色半透明圆角面板、边框与青色高亮；射线 Trigger 通过 Common XR 操作，无第二套 Rig / EventSystem / 输入。
+- Camping Experience / Product & Assembly 保留；四配色 sand-khaki、ivory-brick、olive、slate-blue；第二款禁用 Coming Soon。
+- 恢复原 39 部件及 URP 材质，修复前门防雨罩／衬层缺失灰区；保持产品尺寸、Scale=1 和现有布局，外帐／包边独立配色，五金／内帐固有色保留。
+- Continue 仅发出 CampReadyApp.ProductSelected，Selection 为 productId / colorId / route；LastSelection 为当前组件实例记录。未自动切场景、未持久化、未修改 I02 核心逻辑。完整 API 与操作见 I01 README。
+- UI 基线提交 64a7c60cea94fcc1d6213d1847a28fb6a006539e、材质恢复 0e17756d8efade2fdf824e6b611a58eb295b4d18 及状态记录 4831f5e 已保存到功能分支；本节和 AGENTS／README 随文档提交更新同一 PR #5，以 merge commit 保留完整历史。
+
+### 验证证据与本轮范围
+
+复用既有证据，不重复未受影响测试：
+
+- I01Migration/Compile-and-Verify.log：CAMPREADY_MODULE_LAYOUT_OK、I01_MIGRATION_COMPATIBILITY_PASS、PHASE1_UI_SIMULATOR_PASS。
+- I01Materials/Restore.log：39 部件、5 组外帐、4 组包边、Scale=1；Verify.log：PHASE1_UI_SIMULATOR_PASS。四配色实际 Unity 截图已由用户审阅。
+- 静态资源审查已检查范围、大小、meta/GUID 和引用；原帐篷资源库约 10.89 MiB，未导入两个大型环境库，无新增 LFS 规则。当前依赖变化仅既有 I01 提交中的 TMP 3.0.6。
+- 本轮只更新项目 AGENTS、根与 I01 README、状态及相关历史技术记录的状态提示；不修改功能代码、场景、模型、材质、其他模块、公共配置或依赖，不运行 Unity、不构建 APK。
+- 原主工程未提交 PROJECT_STATUS.md 及未跟踪 PDF 在同步前完整备份并保留；原 Phase1_UI 副本和 I01 功能分支继续保留，不以同步为由丢弃成果。
+
+### 文档差异与非阻塞项
+
+| 历史说法／问题 | 当前采用的决定／状态 |
+| --- | --- |
+| I01 未整合、材质未提交／待视觉验收 | 历史快照；本 main 版本含 PR #5 的 I01 MVP，材质已保存且用户验收，新 I01 实机仍待验收 |
+| Unity 6、旧模块编号或 I03_EnterTent | 固定 Unity 2022.3.60f1 与当前模块命名；I02 为组装，I03 为物品操作，进入帐篷移动归 Common |
+| 独立自定义 XR、Start VR、桌面键鼠提示 | 采用 Common XR、World Space UI、全手柄；键鼠只用于编辑器 Simulator |
+| 原 Built-in 复杂织纹／灯光透射 | URP MVP 已接受，不声称逐像素还原；本阶段暂停优化 |
+| 产品数据含其他 lesson / ready 字段 | 结构保留不表示对应体验已整合；以运行接线和模块接口为准 |
+| 首轮无明显问题等于全面验收 | 仅记录实际首轮反馈，不能代替新 I01 或完整体验链的正式实机验收 |
+| CODEOWNERS 模板等于保护已生效 | 本轮检查 main 未启用分支保护，rulesets 为空，无已配置必需检查；模板仍需团队配置，不修改仓库策略 |
+
+旧 T00 构建工具的 E 盘路径属于遗留非阻塞项；未另行适配不调用。产品容量／重量／防水未提供时显示 Not provided。复杂视觉差异和缺失设备记录不升级为已完成验收，也不重开已解决的灰区缺陷。
+
+### 后续任务与优先级
+
+1. P1：针对当前 I01 安排 Quest 3 实机验收，记录具体代码／包版本、设备、日期、UI 可读性、射线操作、四配色／网布与性能；补录 Common / I02 已发生的首轮测试覆盖，不机械重测。
+2. P1：由 Integration 与模块负责人约定两路线导航、返回／重试、选择数据生命周期和 I02 完成／重置契约，再经授权实施；不直接替换 I02 模型和核心逻辑。
+3. P2：接收并比较 I03 / I04 / I05 成员成果与 Part B 重叠部分，确认职责和最小适配后整合；未导入成果标记未整合。
+4. P2：团队确认并配置真实 CODEOWNERS／分支保护，必要大型二进制采用 LFS 路径白名单，交付排除缓存和构建产物。
+5. P3：仅在另行授权且 MVP 有实际需要时再考虑复杂织纹／透光、环境和后续产品。
+
+## 历史开发记录（保留原始快照，当前状态以上文为准）
+
 ## 模块定义统一（2026-12-18）
 
 - 统一编号：I01_ChooseTent 产品选择、I02_Assembly 引导式组装、I03_Manipulation 物品操作、I04_Environment 环境切换、I05_SpaceBoundary 空间边界探索。

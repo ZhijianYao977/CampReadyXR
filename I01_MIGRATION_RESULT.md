@@ -1,5 +1,7 @@
 # I01 本地迁移结果
 
+> 历史阶段记录：后文“未提交／待验收／未整合”仅描述当时快照。当前 I01 MVP 与模型材质已通过阶段性验收并保存至 feature/i01-product-ui，随 PR #5 整合；最新分维度状态见 [PROJECT_STATUS.md](PROJECT_STATUS.md)，实机验收仍待完成。
+
 - 工作目录：C:/dev/Codex/Projects/CampReady_I01_Integration；独立克隆分支 feature/i01-product-ui，基点及复核远端main均为115e999667cfebd7d1971806c1b38f3845ecb9fe。
 - 定向迁入I01及最新视觉修复，保留98个原文件及meta/GUID；新增一个迁移验证入口I01MigrationCheck及其meta，测试输出重定向到新日志目录，模块README增加新分支说明。没有迁入旧I03_EnterTent。
 - 唯一新增依赖：com.unity.textmeshpro 3.0.6；现有锁条目完全相同，未覆盖ProjectSettings或改其他包。普通Git管理现有约14MiB资源，无新增LFS规则和大型环境库。
